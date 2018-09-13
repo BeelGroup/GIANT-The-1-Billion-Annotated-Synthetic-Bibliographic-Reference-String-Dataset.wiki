@@ -1,2 +1,2 @@
 # CrossRef
-The used source for this rep is CrossRef, it can downloaded from [https://doi.org/b48h](https://doi.org/b48h) linked from the Github rep [https://github.com/greenelab/crossref](greenelab/crossref)
+The used source for this rep is CrossRef, it can downloaded from [doi.org/b48h](https://doi.org/b48h) linked from the Github rep [greenelab/crossref](https://github.com/greenelab/crossref). The file is gzip (7GB zipped, 161GB unpacked)

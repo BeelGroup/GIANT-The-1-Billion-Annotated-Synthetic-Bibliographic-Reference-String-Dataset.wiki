@@ -1,8 +1,7 @@
 # CrossRef
 The used source for this rep is CrossRef, it can downloaded from [doi.org/b48h](https://doi.org/b48h) [AltLink](https://api.figshare.com/v2/articles/4816720) linked from the Github rep [greenelab/crossref](https://github.com/greenelab/crossref). The file is gzip (7GB zipped, 161GB unpacked).
 
-This file is a line-delimited JSON (LDJSON). See the [next step Create-Citation-Dataset](Create-Citation-Dataset-(csv))
-
+This file is a line-delimited JSON (LDJSON). See the [next step Create-Citation-Dataset](Create-Citation-Dataset-(csv)) on how to process the dataset to create Citation Dataset CSV file
 
 
 # WikiData

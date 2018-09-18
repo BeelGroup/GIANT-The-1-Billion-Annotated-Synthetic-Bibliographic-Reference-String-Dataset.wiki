@@ -18,3 +18,4 @@ This script aims to read the citeproc dump and creates ciations strings in all 1
 
 ## Author
 M. Schibel
+mshd94 (*@*) gmail.com

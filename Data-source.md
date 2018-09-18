@@ -1,5 +1,10 @@
 # CrossRef
-The used source for this rep is CrossRef, it can downloaded from [doi.org/b48h](https://doi.org/b48h) linked from the Github rep [greenelab/crossref](https://github.com/greenelab/crossref). The file is gzip (7GB zipped, 161GB unpacked)
+The used source for this rep is CrossRef, it can downloaded from [doi.org/b48h](https://doi.org/b48h) [AltLink](https://api.figshare.com/v2/articles/4816720) linked from the Github rep [greenelab/crossref](https://github.com/greenelab/crossref). The file is gzip (7GB zipped, 161GB unpacked).
+
+This file is a line-delimited JSON (LDJSON). See the [next step Create-Citation-Dataset](Create-Citation-Dataset-(csv))
+
+
+
 # WikiData
 Another possiblity is to get the data from Wikidata, they are working on a [project](https://www.wikidata.org/wiki/Wikidata:WikiProject_Source_MetaData) to insert all scholarly articles into Wikidata. It has currently 13.7 million items with DOIs ([source](https://www.wikidata.org/wiki/Property_talk:P356))
 

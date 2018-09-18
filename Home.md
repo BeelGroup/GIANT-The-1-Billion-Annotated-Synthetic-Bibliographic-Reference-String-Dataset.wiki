@@ -2,6 +2,11 @@ Welcome to the CitationDataset wiki!
 ## Introduction
 This script aims to read the citeproc dump and creates ciations strings in all 1700 CSL styles
 
+## Special Thanks to 
+* Joeran Beel
+* Andrew Collins
+* Dominika Tkaczyk
+
 ## Requirements
  
  nodejs

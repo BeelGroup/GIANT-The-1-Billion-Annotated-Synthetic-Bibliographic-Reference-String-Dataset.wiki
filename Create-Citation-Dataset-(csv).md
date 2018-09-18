@@ -20,3 +20,14 @@ Example:
 
  
 This script will generate `cslciteproc.json` and `output/output_strings_(citations)_(rand).csv` file
+
+# CSV format
+* Delimiter: commma ","
+* Columns:
+  * doi
+  * type
+  * citationtype
+  * citationstring
+  * json 
+  * bibtex
+  * annotated

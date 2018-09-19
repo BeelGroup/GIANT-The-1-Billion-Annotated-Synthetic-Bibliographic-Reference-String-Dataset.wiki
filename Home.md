@@ -16,6 +16,10 @@ This script aims to read the citeproc dump convert it to citeproc JSON and then 
 `curl -sL https://deb.nodesource.com/setup_10.x | sudo -E bash -`
 
 `sudo apt-get install -y nodejs`
+## First steps
+
+Install depedancies with `npm init`
+
 ## Used libraries
 * **fs** for reading files
 * [**citeproc-js-node**](https://www.npmjs.com/package/citeproc-js-node) - a wrapper for [citeproc-js](https://github.com/Juris-M/citeproc-js)
